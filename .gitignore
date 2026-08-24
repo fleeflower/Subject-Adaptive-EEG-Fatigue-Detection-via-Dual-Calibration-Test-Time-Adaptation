@@ -1,0 +1,25 @@
+# EEG data and metadata
+data/
+converted_vigilance_realistic/
+*.npy
+*.npz
+*.csv
+
+# Trained models and archives
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.zip
+*.7z
+
+# Python and experiment caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# Local logs
+*.log
+runs/
